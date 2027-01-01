@@ -32,7 +32,8 @@ Particularly welcome:
   no comparatives; a restating company has two versions of the same period. The rules
   must have an answer that is honest as well as strict.
 - **A rule that is unenforceable.** Anything a checker cannot verify is advice, and
-  should be labelled as advice rather than sitting among requirements.
+  should be labelled as advice rather than sitting among requirements. Our checker lists
+  what it had to leave to a person, which is a good place to start looking.
 
 Open an issue. These are worth discussing before anyone writes a patch.
 
@@ -44,7 +45,7 @@ more useful half.
 
 ## 4. Build a checker
 
-Ours will be open and is not meant to be the only one. A second implementation
+Ours is in [`checker/`](checker/) and is not meant to be the only one. A second implementation
 disagreeing with the first is how the specification's ambiguities get found.
 
 ## What we will push back on
@@ -54,7 +55,8 @@ market belongs in a profile; one that matters to one company belongs nowhere.
 
 **A taxonomy.** XBRL exists, is mandatory in several markets, and is better at this
 than we would be. This is a summary with a pointer to the filing, not a data model, and
-attempts to make it one should be resisted.
+attempts to make it one should be resisted. The data file added in 0.2 is as near as it
+should come, and [CHANGES.md](CHANGES.md) says why we think it is not over the line.
 
 **Scoring.** The specification says whether a file conforms. It does not say whether a
 company is doing well, and it must never be read that way. A conforming file about a
@@ -71,7 +73,8 @@ So that settled ground is not re-litigated by accident:
 |---|---|
 | The name `financials.txt` | Descriptive, and the domain is held. It covers interim results and trading updates too; `results.txt` was narrower still. |
 | Markdown, not JSON or YAML | It is read by people and by models. JSON is read well by neither, and the file's whole purpose is to be read. |
-| `/.well-known/` | A conventional, discoverable, uncontested location. |
+| A CSV beside the Markdown, not instead of it | The text is read, and the figures are computed with. It is optional, it names no measures, and the Markdown is complete without it. |
+| `/.well-known/` | A conventional, discoverable location. The name has still to be registered with IANA. |
 | Extends `llms.txt` rather than competing | That convention has adoption. Forking it would split a small audience for no gain. |
 | Hash, not signature | A hash is checkable by anyone with the file and the source. Signing needs a key distribution story nobody has asked for yet. See SPEC §9. |
 | No full statements | Reproducing a balance sheet in Markdown helps nobody. Link the filed one. |

@@ -1,0 +1,2 @@
+# A data file is checked by its SHA-256, so its line endings are left as they were written.
+*.csv -text
