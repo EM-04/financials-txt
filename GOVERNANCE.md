@@ -1,6 +1,6 @@
 # Governance
 
-Draft 0.1 · 4 October 2026
+Draft 0.2
 
 ## Who runs this
 
@@ -21,7 +21,8 @@ The protection is that walking away costs almost nothing:
 
 - **CC0.** No permission is needed, now or ever. Fork it the day we disappoint you.
 - **No vendor fields.** Nothing in the format exists because EM04 wanted it there, and
-  nothing ever will: no `generator`, no attribution, no branding.
+  nothing ever will: no `generator`, no attribution, no branding. From 0.2 that is a
+  rule of the specification (SPEC §5.8), and the checker fails a file that breaks it.
 - **Boring to implement.** It is Markdown with required headings and eight rules, and a
   spreadsheet and an afternoon are enough. There is no moat in the format, and there is
   not meant to be one.
@@ -86,7 +87,10 @@ Version numbers are semantic, and changed conservatively:
 | New optional section, new profile | minor | |
 | New requirement, changed integrity rule | major | Four-week comment period. |
 
-Published files declare the version they target. A checker reports against the declared
+While the specification is a draft, before 1.0, a change that would be major raises the
+second number instead. It still has its four weeks.
+
+Published files declare the version they target, in `## Basis` (SPEC §4.2). A checker reports against the declared
 version, never the latest. A file conforming in 2026 does not stop conforming because
 the specification moved in 2028.
 

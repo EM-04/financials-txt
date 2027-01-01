@@ -1,0 +1,69 @@
+# Norwood & Kite Design Ltd
+
+> Monthly report for November 2026. Unaudited management figures in GBP, in full.
+> Published 11 December 2026. Not filed; see Source.
+
+## Identity
+- Legal name: Norwood & Kite Design Ltd
+- Jurisdiction: United Kingdom (England and Wales)
+- Company number: 09847213
+- LEI: (none)
+- Ticker: (unlisted)
+
+## Basis
+- Format: financials.txt 0.2
+- Period: November 2026
+- Comparative: October 2026; November 2025
+- Status: unaudited
+- Approved: Hannah Norwood, Managing Director, 10 December 2026
+- Framework: none. Prepared on the accounting policies of the 2026 annual accounts
+- Not included: tax, and the year-end review of work in progress
+- Currency: GBP
+- Units: in full
+- Consolidation: single entity
+- Profiles: core, management
+
+## Headline figures
+| Measure | November 2026 | October 2026 | Change | November 2025 | Change |
+|---|---|---|---|---|---|
+| Revenue | 35,150 | 37,400 | -6.0% | 23,900 | +47.1% |
+| Cost of sales | 11,240 | 11,020 | +2.0% | 7,050 | +59.4% |
+| Gross profit | 23,910 | 26,380 | -9.4% | 16,850 | +41.9% |
+| Gross margin (derived) | 68.0% | 70.5% | -2.5 points | 70.5% | -2.5 points |
+| Operating expenses | 17,980 | 17,350 | +3.6% | 15,900 | +13.1% |
+| Operating profit | 5,930 | 9,030 | -34.3% | 950 | +524.2% |
+| Profit before tax | not stated | not stated | n/a | not stated | n/a |
+| Cash at period end | 93,470 | 96,720 | -3.4% | 64,980 | +43.8% |
+
+Derived: Gross margin is Gross profit divided by Revenue.
+
+## What changed
+*Movements of 5% or more, or 1 point or more of a margin.*
+
+- Revenue fell 6.0% on October 2026, to 35,150.
+- Revenue rose 47.1% on November 2025, to 35,150.
+- Cost of sales rose 59.4% on November 2025, to 11,240.
+- Gross profit fell 9.4% on October 2026, to 23,910.
+- Gross profit rose 41.9% on November 2025, to 23,910.
+- Gross margin fell 2.5 points on October 2026, to 68.0%.
+- Gross margin fell 2.5 points on November 2025, to 68.0%.
+- Operating expenses rose 13.1% on November 2025, to 17,980.
+- Operating profit fell 34.3% on October 2026, to 5,930.
+- Operating profit rose 524.2% on November 2025, to 5,930.
+- Cash at period end rose 43.8% since November 2025, to 93,470.
+
+Figures published before and changed since:
+
+- Revenue for October 2026 was published as 38,250 and is 37,400 here.
+- Gross profit for October 2026 was published as 27,230 and is 26,380 here.
+- Operating profit for October 2026 was published as 9,880 and is 9,030 here.
+
+## Data file
+- File: https://example.com/reports/2026-11.csv
+- SHA-256: ae9b54e925da2ac5106a910b43df7fc7d7a9cdf25e8606075cb84e2b27597717
+
+## Source
+- Document: https://example.com/reports/2026-11.pdf
+- Published: 2026-12-11
+- SHA-256: b5bb9d8014a0f9b1d61e21e796d78dccdf1352f23cd32812f4850b878ae4944c
+- Filed: not filed

@@ -1,0 +1,22 @@
+measure,label,period,value,unit,kind,basis,status,was
+revenue,Revenue,2026-11,35150,GBP,reported,unaudited,stated,
+revenue,Revenue,2026-10,37400,GBP,reported,unaudited,restated,38250
+revenue,Revenue,2025-11,23900,GBP,reported,unaudited,stated,
+cost-of-sales,Cost of sales,2026-11,11240,GBP,reported,unaudited,stated,
+cost-of-sales,Cost of sales,2026-10,11020,GBP,reported,unaudited,stated,
+cost-of-sales,Cost of sales,2025-11,7050,GBP,reported,unaudited,stated,
+gross-profit,Gross profit,2026-11,23910,GBP,reported,unaudited,stated,
+gross-profit,Gross profit,2026-10,26380,GBP,reported,unaudited,restated,27230
+gross-profit,Gross profit,2025-11,16850,GBP,reported,unaudited,stated,
+operating-expenses,Operating expenses,2026-11,17980,GBP,reported,unaudited,stated,
+operating-expenses,Operating expenses,2026-10,17350,GBP,reported,unaudited,stated,
+operating-expenses,Operating expenses,2025-11,15900,GBP,reported,unaudited,stated,
+operating-profit,Operating profit,2026-11,5930,GBP,reported,unaudited,stated,
+operating-profit,Operating profit,2026-10,9030,GBP,reported,unaudited,restated,9880
+operating-profit,Operating profit,2025-11,950,GBP,reported,unaudited,stated,
+cash,Cash at period end,2026-11-30@end,93470,GBP,reported,unaudited,stated,
+cash,Cash at period end,2026-10-31@end,96720,GBP,reported,unaudited,stated,
+cash,Cash at period end,2025-11-30@end,64980,GBP,reported,unaudited,stated,
+gross-margin,Gross margin,2026-11,0.680228,ratio,derived,unaudited,stated,
+gross-margin,Gross margin,2026-10,0.705348,ratio,derived,unaudited,restated,0.711895
+gross-margin,Gross margin,2025-11,0.705021,ratio,derived,unaudited,stated,

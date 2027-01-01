@@ -1,6 +1,6 @@
 # Profile: `uk`
 
-United Kingdom · Companies Act 2006 · draft 0.1 · 4 October 2026
+United Kingdom · Companies Act 2006 · draft 0.2
 
 This profile extends [the core specification](../SPEC.md) and is declared as:
 
@@ -79,8 +79,8 @@ been filed, and **SHOULD** link the Companies House record:
 
 ### U5: Framework must be named
 
-`## Basis` **MUST** state the framework: `UK-adopted IFRS`, `FRS 102`, `FRS 102
-Section 1A` or `FRS 105`. The same figure means different things under FRS 105 and
+`## Basis` **MUST** state the framework: `UK-adopted IFRS`, `FRS 101`, `FRS 102`,
+`FRS 102 Section 1A` or `FRS 105`. The same figure means different things under FRS 105 and
 UK-adopted IFRS, and a model cannot infer which applies.
 
 ### U6: Section 172 statement
@@ -100,7 +100,9 @@ Each of these gaps needs someone who files under the regime.
   Secondary sources discuss Rule 26 (corporate governance disclosure) far more often,
   and the two should not be conflated. Do not cite Rule 19 here until someone has read
   the rulebook.
-- **Interim and half-year results.** Scope, and whether a lighter profile is warranted.
+- **Interim and half-year results** that are announced or filed. Scope, and whether a
+  lighter profile is warranted. A company's own monthly or quarterly report, which is
+  neither, has the [`management`](management.md) profile.
 - **Structured digital reporting.** UK listed companies have iXBRL tagging obligations.
   Whether `## Source` should reference the tagged filing separately from the PDF is
   unresolved, though it probably should.
